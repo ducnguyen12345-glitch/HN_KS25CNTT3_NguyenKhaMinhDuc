@@ -1,0 +1,45 @@
+body {
+    background-color: #fff7ed;
+    font-family: cursive;
+    color: #92400e;
+}
+
+.title {
+    background-color: #fde68a;
+    text-align: center;
+}
+
+.a {
+    background-color: #fed7aa;
+    text-align: center;
+}
+
+.img {
+    text-align: center;
+}
+
+.content h2 {
+    background-color: white;
+
+}
+.content p {
+    color: black;
+}
+
+footer {
+    text-align: center;
+    background-color: #78350f;
+    color: white;
+}
+
+.li:hover {
+    background-color: #78350f;
+    color: yellow;
+}
+
+
+
+
+
+
+
